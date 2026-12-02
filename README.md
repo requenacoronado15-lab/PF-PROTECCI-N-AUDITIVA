@@ -1,5 +1,5 @@
 # Verificación de EPP (casco, chaleco, protección auditiva) con YOLO11
-UTP – Herramientas de desarrollo profesional Civil. Cordova Roja Maicol · Moreno Viera Erick Ericson · Requena Coronado Ricardo Francisco.
+UTP – Herramientas de desarrollo profesional Civil. Cordova Rojas Maicol · Moreno Viera Erick Ericson · Requena Coronado Ricardo Francisco.
 
 Clases: Casco, Casco con proteccion auditiva, Chaleco, Proteccion auditiva.
 
